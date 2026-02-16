@@ -1,0 +1,23 @@
+flutter_native_splash:
+   android: true
+   ios: true
+   web: true
+   color: "#FFFFFF"
+   color_dark: "#171717"
+   image: assets/images/news_light_splash_background_img.png
+   image_dark: assets/images/news_dark_splash_background_img.png
+   branding: assets/images/news_light_branding_background_img.png
+   branding_dark: assets/images/news_dark_branding_background_img.png
+   branding_mode: bottom                # default bottom
+   branding_bottom_padding: 8          # default 0
+   fullscreen: true                # default false
+
+   android_12:
+     color: "#FFFFFF"
+     color_dark: "#FFFFFF"
+     image: assets/images/news_light_splash_background_img.png
+     image_dark: assets/images/news_dark_splash_background_img.png
+     icon_background_color: "#FFFFFF"
+     icon_background_color_dark: "#171717"
+     branding: assets/images/news_light_branding_background_img.png
+     branding_dark: assets/images/news_dark_branding_background_img.png

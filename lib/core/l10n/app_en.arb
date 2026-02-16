@@ -1,0 +1,25 @@
+{
+  "homeText": "Home",
+  "newsAppTitle": "News App",
+  "welcomeMessage": "Good Morning \nHere is Some News For You",
+  "viewAll": "View All",
+  "englishText": "English",
+  "arabicText": "Arabic",
+  "darkText": "Dark",
+  "lightText": "Light",
+  "themeText": "Theme",
+  "backToHome": "Back To Home",
+  "search": "Search",
+  "business"  : "Business",
+  "entertainment" : "Entertainment",
+  "health" : "Health",
+  "general"  : "General",
+  "science"  : "Science",
+  "sport" : "Sports",
+  "technology" : "Technology",
+  "language" : "Language",
+  "unknown" : "Unknown",
+  "noDataFound" : "No Data Found",
+  "enterSearchHintText" : "Enter a search term"   
+
+}
