@@ -1,4 +1,3 @@
-Here is a professional and comprehensive README.md for your project in English, based on the architecture and features we've discussed.
 
 📰 News App - Flutter MVVM
 A high-performance, feature-rich news application built with Flutter following the MVVM (Model-View-ViewModel) architectural pattern. This project provides a seamless experience for browsing global and local news from various categories and sources.
